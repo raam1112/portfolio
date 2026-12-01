@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal web developer portfolio showcasing projects, skills, and contact details." />
+  <title>Portfolio | Web Developer</title>
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet (edit colors & layout in css/style.css) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Accessibility skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-badge" id="brand-initials">YN</span>
+        <span class="brand-name" id="brand-name">Your Name</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle dark/light theme"
+        >
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">Open to opportunities</span>
+          </div>
+
+          <p class="hero-eyebrow" id="hero-role">Full-Stack Web Developer</p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-accent" id="hero-name">Your Name</span>.<br />
+            <span id="hero-headline">Building clean, responsive web experiences.</span>
+          </h1>
+          <p class="hero-bio" id="hero-bio">
+            Edit js/data.js to customize your bio, skills, projects, and contact information.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="#" class="btn btn-ghost" id="hero-resume" target="_blank" rel="noopener noreferrer">
+              Resume &nearr;
+            </a>
+          </div>
+
+          <div class="social-row" id="hero-socials" aria-label="Social links"></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="avatar-frame" id="hero-avatar">
+              <!-- Populated with image or initials from js/data.js -->
+            </div>
+            <div class="profile-meta">
+              <p class="profile-meta-name" id="card-name">Your Name</p>
+              <p class="profile-meta-role" id="card-role">Full-Stack Web Developer</p>
+              <p class="profile-meta-location" id="card-location">Your City, Country</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About</span>
+          <h2 class="section-title">A little about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-paragraphs"></div>
+          <div class="highlights-grid reveal" id="about-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Skills</span>
+          <h2 class="section-title">Technologies &amp; Tools</h2>
+          <p class="section-subtitle">
+            The core languages, frameworks, and tools I use to build web applications.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-subtitle">
+            A collection of projects showcasing frontend, backend, and UI design work.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Background</span>
+          <h2 class="section-title">Education &amp; Experience</h2>
+        </div>
+
+        <div class="timeline" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Let's work together</h2>
+          <p class="section-subtitle" id="contact-subheading">
+            Have a question or project in mind? Reach out using the form or email below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card">
+              <span class="info-label">Email</span>
+              <a href="mailto:your.email@example.com" class="info-value" id="contact-email">
+                your.email@example.com
+              </a>
+              <button type="button" class="btn btn-sm btn-secondary" id="copy-email-btn">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="info-card">
+              <span class="info-label">Location</span>
+              <p class="info-value" id="contact-location">Your City, Country</p>
+            </div>
+
+            <div class="info-card">
+              <span class="info-label">Connect</span>
+              <div class="social-row" id="contact-socials"></div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                placeholder="Jane Doe"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                placeholder="jane@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project or opportunity..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year">2026</span> <span id="footer-name">Your Name</span>. All rights reserved.
+      </p>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Load your editable data first, then interactive site logic -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
